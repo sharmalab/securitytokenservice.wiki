@@ -109,3 +109,35 @@ security-dashboard in AIME/Bindaas.</span></span>
 
 <span style="color: rgb(0,0,255);"><span style="color: rgb(0,0,0);">  
 </span></span>
+
+
+
+Creating a LDAP/CSM based Identity Service
+------------------------------------------
+
+After signing into the admin console, click on the <span
+style="color: rgb(0,0,255);">`Create New Service`</span> Button.
+
+From the Identity Provider choose LDAP Identity Provider and copy/paste
+following configuration in the text-box :
+
+``` theme:
+{"ldapConfiguration":{"ldapUrl":"ldap://10.28.163.89:1389","dnTemplate":"cn=%s,ou=Users,dc=cancerimagingarchive,dc=net","searchUsersLdapQuery":"ou=Users,dc=cancerimagingarchive,dc=net"},"csmConfiguration":{"username":"nciaadmin","password":"passwd","jdbcUrl":"jdbc:mysql://10.28.163.67:3306/ncia","jdbcDriver":"com.mysql.jdbc.Driver"},"issuerName":"TCIA"}
+```
+
+ 
+
+ldapUrl : Base LDAP URL
+
+dnTemplate : Template for construcing DN from usernames
+
+searchUsersLdapQuery : LDAP query for searching Users
+
+Click on the save button to create the service. The base URL of this new
+service will be <span
+style="color: rgb(0,0,255);">`http://localhost:1111/securityTokenService/<<service-name>>.`<span
+style="color: rgb(0,0,0);"> Use this value to configure the
+security-dashboard in AIME/Bindaas.</span></span>
+
+<span style="color: rgb(0,0,255);"><span style="color: rgb(0,0,0);">  
+</span></span>
