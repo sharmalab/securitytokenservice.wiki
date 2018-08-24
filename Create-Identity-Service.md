@@ -1,7 +1,7 @@
 Identity Service
 ----------------
 
-Using the admin console provided by Rakshak, system administrator can
+Using the admin console provided by Rakshak, a system administrator can
 create/edit Identity Services. Identity Service is an abstraction for
 common security-related services such as user authentication and group
 membership management. Rakshak provides out of box support for the
@@ -47,27 +47,27 @@ following configuration in the text-box :
 
  
 
-ldapHost : LDAP Server hostname
+ldapHost: LDAP Server hostname
 
-ldapPort : LDAP Server port
+ldapPort: LDAP Server port
 
-baseDN : DN of the base search path
+baseDN: DN of the base search path
 
-dnTemplate : DN template for constructing DN of users for authentication
+dnTemplate: DN template for constructing DN of users for authentication
 
-bindUsername : Username for bind operation. Must have proper permissions
+bindUsername: Username for bind operation. Must have proper permissions
 to read/write LDAP database
 
-bindPassword : Password
+bindPassword: Password
 
-searchUsersLdapQuery : Query to search for Users
+searchUsersLdapQuery: Query to search for Users
 
-searchGroupsLdapQuery : Query to search for Groups
+searchGroupsLdapQuery: Query to search for Groups
 
-issuerName : Name of the Issuer. This name is embedded in the SAML token
+issuerName: Name of the Issuer. This name is embedded in the SAML token
 returned by the issueToken request
 
-tokenLifetime : Lifetime of SAML token in seconds
+tokenLifetime: Lifetime of SAML token in seconds
 
  
 
@@ -95,11 +95,11 @@ following configuration in the text-box :
 
  
 
-baseSTSUrl : Base URL of STS 1.0
+baseSTSUrl: Base URL of STS 1.0
 
-host : hostname of the service
+host: hostname of the service
 
-port : service port
+port: service port
 
 Click on the save button to create the service. The base URL of this new
 service will be <span
@@ -112,7 +112,7 @@ security-dashboard in AIME/Bindaas.</span></span>
 
 
 
-Creating a LDAP/CSM based Identity Service
+Creating an LDAP/CSM based Identity Service
 ------------------------------------------
 
 After signing into the admin console, click on the <span
@@ -127,11 +127,11 @@ following configuration in the text-box :
 
  
 
-ldapUrl : Base LDAP URL
+ldapUrl: Base LDAP URL
 
-dnTemplate : Template for construcing DN from usernames
+dnTemplate: Template for construcing DN from usernames
 
-searchUsersLdapQuery : LDAP query for searching Users
+searchUsersLdapQuery: LDAP query for searching Users
 
 Click on the save button to create the service. The base URL of this new
 service will be <span
