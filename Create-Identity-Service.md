@@ -80,3 +80,32 @@ security-dashboard in AIME/Bindaas.</span></span>
 <span style="color: rgb(0,0,255);"><span style="color: rgb(0,0,0);">  
 </span></span>
 
+Creating a Dorian/GridGrouper based Identity Service
+----------------------------------------------------
+
+After signing into the admin console, click on the <span
+style="color: rgb(0,0,255);">`Create New Service`</span> Button.
+
+From the Identity Provider choose LDAP Identity Provider and copy/paste
+following configuration in the text-box :
+
+``` theme:
+{"baseSTSUrl":"https://secure01.cci.emory.edu:8443/SecurityTokenServicePF/rest/STS","host":"secure01.cci.emory.edu","protocol":"https","port":8443}
+```
+
+ 
+
+baseSTSUrl : Base URL of STS 1.0
+
+host : hostname of the service
+
+port : service port
+
+Click on the save button to create the service. The base URL of this new
+service will be <span
+style="color: rgb(0,0,255);">`http://localhost:1111/securityTokenService/<<service-name>>.`<span
+style="color: rgb(0,0,0);"> Use this value to configure the
+security-dashboard in AIME/Bindaas.</span></span>
+
+<span style="color: rgb(0,0,255);"><span style="color: rgb(0,0,0);">  
+</span></span>
