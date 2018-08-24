@@ -141,3 +141,31 @@ security-dashboard in AIME/Bindaas.</span></span>
 
 <span style="color: rgb(0,0,255);"><span style="color: rgb(0,0,0);">  
 </span></span>
+
+Creating a File-based Identity Service
+--------------------------------------
+
+After signing into the admin console, click on the <span
+style="color: rgb(0,0,255);">`Create New Service`</span> Button.
+
+From the Identity Provider choose FileBased Identity Provider and
+copy/paste following configuration in the text-box :
+
+``` theme:
+{"userStore":{"admin":"password"},"groupStore":{"admin":["admin"]},"tokenLifetime":3600}
+```
+
+ 
+
+userStore: Map of usernames/passwords
+
+groupStore: Map of groups to List of usernames
+
+Click on the save button to create the service. The base URL of this new
+service will be <span
+style="color: rgb(0,0,255);">`http://localhost:1111/securityTokenService/<<service-name>>.`<span
+style="color: rgb(0,0,0);"> Use this value to configure the
+security-dashboard in AIME/Bindaas.</span></span>
+
+<span style="color: rgb(0,0,255);"><span style="color: rgb(0,0,0);">  
+</span></span>
